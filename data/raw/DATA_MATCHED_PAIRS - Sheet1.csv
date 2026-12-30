@@ -1,0 +1,22 @@
+Match Pair Number,Match Pair ID,Economic Sector,Item Description (1980s),Year (1980s),Value (1980s),Item Description (2020s),Year (2020s),Value (2020s),Unit
+1,TOURISM_PAYROLL_DOLLARS,Tourism,Total tourism payroll,1980,28050000,Total tourism payroll,2020,159800000,Dollars
+2,TOURISM_EMPLOYEES_WORKERS,Tourism,Number of tourism employees,1980,1180,Number of tourism employees,2020,6690,Workers
+3,ACCOMMODATION_PAYROLL_DOLLARS,Tourism,Accommodation sector payroll,1980,10200000,Accommodation sector payroll,2020,62400000,Dollars
+4,ACCOMMODATION_EMPLOYEES_WORKERS,Tourism,Number of accommodation employees,1980,150,Number of accommodation employees,2020,2040,Workers
+5,TOURISM_ESTABLISHMENTS_COUNT,Tourism,Number of tourism establishments,1980,230,Number of tourism establishments,2020,740,Establishments
+6,LOGGING_PAYROLL_DOLLARS,Logging,Total logging payroll,1980,43900000,Total logging payroll,2020,101200000,Dollars
+7,LOGGING_EMPLOYEES_WORKERS,Logging,Number of logging employees,1980,2210,Number of logging employees,2020,1240,Workers
+8,LOGGING_ESTABLISHMENTS_COUNT,Logging,Number of logging establishments,1980,295,Number of logging establishments,2020,170,Establishments
+9,LOGGING_AVG_WAGE_DOLLARS,Logging,Average wage in logging sector,1980,18700,Average wage in logging sector,2020,84600,Dollars
+10,RETAIL_PAYROLL_DOLLARS,Retail,Total retail payroll (NSA),1980,36500000,Total retail payroll (NSA),2020,147000000,Dollars
+11,RETAIL_EMPLOYEES_WORKERS,Retail,Number of retail employees (NSA),1980,2050,Number of retail employees (NSA),2020,7180,Workers
+12,RETAIL_ESTABLISHMENTS_COUNT,Retail,Number of retail establishments (NSA),1980,430,Number of retail establishments (NSA),2020,1160,Establishments
+13,RETAIL_SALES_VOLUME_DOLLARS,Retail,Total retail sales volume (NSA),1980,222000000,Total retail sales volume (NSA),2020,995000000,Dollars
+14,RETAIL_AVG_WAGE_DOLLARS,Retail,Average wage in retail sector (NSA),1980,11900,Average wage in retail sector (NSA),2020,43000,Dollars
+15,RETAIL_SALES_WASCO_COUNTY,Retail,Retail sales in Wasco County,1980,132000000,Retail sales in Wasco County,2020,602000000,Dollars
+16,RETAIL_SALES_NSA,Retail,Retail sales across NSA,1980,270000000,Retail sales across NSA,2020,1290000000,Dollars
+17,SERVICE_PAYROLL_DOLLARS_NSA,Service,Total service payroll (NSA),1980,54000000,Total service payroll (NSA),2020,278000000,Dollars
+18,SERVICE_EMPLOYEES_WORKERS_NSA,Service,Number of service employees (NSA),1980,2820,Number of service employees (NSA),2020,10500,Workers
+19,SERVICE_ESTABLISHMENTS_COUNT_NSA,Service,Number of service establishments (NSA),1980,315,Number of service establishments (NSA),2020,1060,Establishments
+20,SERVICE_SALES_VOLUME_DOLLARS_NSA,Service,Total service sales volume (NSA),1980,185000000,Total service sales volume (NSA),2020,1205000000,Dollars
+21,SERVICE_AVG_WAGE_DOLLARS_NSA,Service,Average wage in service sector (NSA),1980,20100,Average wage in service sector (NSA),2020,59400,Dollars
