@@ -3,14 +3,12 @@
 
 ## Overview
 This repository contains a reproducible R data pipeline designed to analyze structural economic shifts 
-across 11 key sectors over a 40-year longitudinal span (1980s–2020s). Originally developed during an 
-economic research internship with the City of The Dalles, this pipeline processes census and municipal 
-economic indicators to inform resource allocation and regional development strategies.
+across 11 key sectors in the Columbia River Gorge over a 40-year longitudinal span (1980s–2020s). I originally developed this pipeline during an economic research internship with the City of The Dalles. This pipeline processed census and municipal economic indicators, ultimately informing resource allocation and regional development strategies.
 
 
 ## Data Privacy & Confidentiality
 The original raw data used in this analysis contains confidential municipal economic figures protected 
-by Non-Disclosure Agreements (NDAs). Therefore, the raw source files are **not** included in this public 
+by Non-Disclosure Agreements. Therefore, the raw source files are **not** included in this public 
 repository. 
 
 
@@ -53,13 +51,13 @@ Absolute Change: Net difference in value between the 2020s and 1980s.
 Percent Change: Relative growth or decline over the period.
 Slope Estimate: Average annual rate of change (linear approximation).
 Ratio Comparison: Multiplicative growth factor.
-Annualized Growth Rate: The geometric mean annual rate of change. (Note: While mathematically structured as a geometric average, this is not treated as a continuous financial compounding rate, given the macroeconomic volatility and structural shifts inherent in a four-decade span.)
+Annualized Growth Rate: The geometric mean annual rate of change. 
 
 
 ## Dependencies
 R (>= 4.0.0)
-tidyverse (for data manipulation and functional programming via purrr)
-here (for robust, cross-platform file path management)
+tidyverse (data manipulation and functional programming via purrr)
+here (for cross-platform file path management)
 
 
 
