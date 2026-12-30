@@ -20,6 +20,7 @@ methodological parallel to my original work.
 
 
 ## Project Structure
+```
 regional-economic-analysis-pipeline/
 ├── .Rproj # RStudio Project file (configures relative paths)
 ├── README.md # Project documentation
@@ -29,6 +30,7 @@ regional-economic-analysis-pipeline/
 ├── data/
 │ └── raw/ # Populated automatically by 00_generate_mock_data.R
 └── outputs/ # Generated sector-specific CSV reports
+```
 
 
 ## How to Run This Pipeline
